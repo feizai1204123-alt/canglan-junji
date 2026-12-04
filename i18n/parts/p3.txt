@@ -1,0 +1,396 @@
+740§Stable Priest
+741§Royal City Steps
+742§Ninety-nine steps, and a shieldguard stands on every one.
+743§Steps Shieldguard
+744§Steps Axe Guard
+745§Steps Crossbowman
+746§Steps Archer
+747§Steps Priest
+748§Fresh Recruit
+749§Clear Stage 1
+750§Victory at Ravensong
+751§Clear Stage 5
+752§Clear Stage 10
+753§Clear Stage 20
+754§Breaking the Royal Gate
+755§Clear Stage 30
+756§A Little Starlight
+757§Earn 15 stars in total
+758§Starlit
+759§Earn 45 stars in total
+760§Sky Full of Stars
+761§3★ on all 30 stages (90 stars)
+762§Heroes
+763§Strong Army
+764§Collect 10 different heroes
+765§Gathering of Heroes
+766§Collect 20 different heroes
+767§Roster Complete
+768§Collect every hero
+769§Legend Arrives
+770§Own a 5★ hero
+771§Tavern Regular
+772§Recruit 10 times at the Tavern
+773§Tavern Owner
+774§Recruit 50 times at the Tavern
+775§Growth
+776§First Blood
+777§Raise a hero to Lv 10
+778§Peak Form
+779§Raise a hero to max level
+780§Diligent Trainee
+781§Train 10 times at Drill Camp
+782§Tempered Steel
+783§Drill a hero to Lv 5
+784§Challenge
+785§Tower Climber
+786§Reach Tower floor 5
+787§Tower Veteran
+788§Reach Tower floor 10
+789§Tower Summit
+790§Reach Tower floor 20
+791§First Boss
+792§Challenge the Daily Boss once
+793§Never Give Up
+794§Challenge the Daily Boss 5 times
+795§Boss Slayer
+796§Defeat the Daily Boss once
+797§Daily
+798§Seven Days Together
+799§Check in for 7 days in total
+800§and {0} more
+801§🏅 Achievement unlocked: {0}{1}
+802§I
+803§A
+804§X
+805§C
+806§H
+807§P
+808§B
+809§T
+810§Dupe
+811§New
+812§A Legendary Hero Appears
+813§Tap to reveal
+814§{0} · {1} · Skill "{2}"
+815§Starter 10-Pull · a 5★ guaranteed
+816§Reveal All
+817§Collect All
+818§Settings
+819§Lord name
+820§Rename
+821§Master sound
+822§Sound FX
+823§Sound FX volume
+824§Music
+825§Music volume
+826§Feedback
+827§Replay tutorial
+828§Version {0}{1} · Progress is saved on this device
+829§Name must be at least 2 characters
+830§Letters, digits or Chinese only, 2–12 characters
+831§Bug / Stuck
+832§Difficulty / Balance
+833§Visuals / Sound
+834§Suggestion / Wished-for feature
+835§Other
+836§Player group QR code
+837§Scan to join the player group
+838§Feedback is currently saved on this device only. Copy it and send it to the developer.
+839§Feedback type
+840§What went wrong, or what would you like added? The more specific the better, e.g. "can't beat Stage 7"
+841§Contact (optional: WeChat / QQ / email)
+842§Send Feedback
+843§Copy Feedback
+844§Automatically attached: current screen, stage progress, device screen size. {0}
+845§Please write a few words of feedback first.
+846§Sending…
+847§Got it. Thanks for your feedback!
+848§Couldn't send just now. Saved on this device and will retry. You can also copy it and send it to the developer.
+849§Saved on this device. Tap "Copy Feedback" to paste it to the developer.
+850§Not given
+851§[Azure Banners Feedback] {0}\n{1}\nContact: {2}\nScreen: {3} · Cleared {4} · Heroes {5} · Tower floor {6}\nDevice: {7}\n{8} · {9}
+852§None
+853§Done
+854§Skipped
+855§Not started
+856§(pending {0})
+857§No stage data yet
+858§None yet
+859§Test Data Panel
+860§Install ID
+861§First open
+862§Launches
+863§Total time
+864§{0} min
+865§Avg per session
+866§{0} s
+867§Active days
+868§Returned after day 1
+869§Tutorial
+870§Recruits
+871§{0} (5★ {1})
+872§Trainings
+873§Tower best
+874§Floor {0}
+875§Events
+876§Report endpoint: {0}
+877§Stage
+878§Started
+879§Win
+880§Loss
+881§Best
+882§Recent feedback
+883§Export JSON
+884§Copy JSON
+885§Clear stats
+886§Take me
+887§Skip tutorial
+888§Welcome, {0}! First, head to the Tavern and recruit your first hero.
+889§Spend 400 gold to recruit a hero. The brighter the card glow, the higher the star rating!
+890§Head to the Tavern to recruit a hero first.
+891§Your heroes are ready. On to the first battle!
+892§Check the enemy lineup, then go to formation.
+893§Tap Stage 1, "Dusk Farmstead".
+894§Head to the Campaign map to march out.
+895§Back to the Stage 1 formation.
+896§A hero portrait lit up! Tap it to cast their skill.
+897§Your army charges and fights by itself. When a hero portrait on the right fills its ring, tap it to cast the skill.
+898§Well fought! Tap here to switch to ×2 / ×3 speed.
+899§Good! Watch them finish the fight.
+900§Tap an empty slot to place them. Tanks in front, archers behind.
+901§Tap the hero you just recruited…
+902§Lineup set. Tap "Fight"!
+903§Claim
+904§First Victory
+905§You've learned recruiting, formation, skills and speed-up. Here's a free 10-pull: one 5★ guaranteed, plus at least one 4★.
+906§Claim Now
+907§Tutorial skipped
+908§Tutorial skipped. You can claim the starter 10-pull on the home screen.
+909§Feats
+910§Feedback
+911§Trials
+912§Get
+913§Today: floor {0}
+914§Stage {0}
+915§Done today
+916§Continue Stage {0} · {1}
+917§View Campaign Map
+918§Claim Starter 10-Pull
+919§Bosses
+920§Arena
+921§Puzzle
+922§Progress is saved on this device
+923§Lord & Settings
+924§{0} · {1} cleared
+925§March Out
+926§Chapters
+927§Cleared {0} / {1}
+928§Chapter star chest
+929§This chapter
+930§Boss stage · {0}
+931§1★ Victory · 2★ all heroes survive · 3★ half the troops survive too
+932§Guardian
+933§(new record)
+934§At today's best, floor {0}:
+935§Clear floor 1 today to claim. The higher you climb, the bigger the reward.
+936§(claimed today)
+937§Come back tomorrow
+938§Endless Trial Tower
+939§Climb from floor 1 every day · Guards change daily · A guardian every 5 floors
+940§Floor
+941§Today's best
+942§F
+943§All-time best
+944§Enemy power {0} · Your lineup {1} · Floor reward {2}{3}
+945§Challenge Floor {0}
+946§Today's Summit Reward
+947§Challenge Modes
+948§Daily Boss{0}
+949§{0} Gold
+950§One boss a day · {0} attempts a day · More damage, better rewards
+951§Daily Boss not open yet
+952§After Stage {0}, a new boss will challenge you every day.
+953§To Campaign
+954§Challenge Boss
+955§{0} · {1} bodyguard squads · {2}s time limit
+956§Attempts today
+957§Damage dealt today
+958§· Best single run {0}% · Your lineup power {1}
+959§Starting a fight uses 1 attempt. The boss rotates daily and its level follows your campaign progress. Rewards are paid automatically as damage tiers are reached.
+960§Not reached
+961§Claim All ({0})
+962§Nothing to claim
+963§Reached {0} / {1} · Claimed {2}
+964§Now
+965§Lv {0}
+966§Drill {0}
+967§Squad +1
+968§Fully maxed
+969§Squad
+970§Owned · Lv {0} · Drill {1} · Squad {2}/{3}
+971§Power ×{0}
+972§Tap the portrait at 100 morale to cast.
+973§{0} · {1} {2}
+974§Growth Preview
+975§Stars are a hero's innate rarity. To get stronger, use levels, gear, drill and squad expansion (this hero's squad cap: {0}).
+976§Want full-screen play without the address bar? In Safari, tap Share → "Add to Home Screen"
+977§Want full-screen play? Open this page in Safari first, then tap Share → "Add to Home Screen"
+978§Got it
+979§📲 Install to your home screen and play full-screen like an app.
+980§Install
+981§Not now
+982§Claimed "{0}": {1}
+983§Claimed {0} achievements: {1}
+984§Today's reward is already claimed, or floor 1 isn't cleared yet
+985§Claimed summit reward: {0}
+986§Unlocks after Stage {0}{1}
+987§This chest has already been opened
+988§Opens at {0} stars in this chapter
+989§Chest opened: {0}
+990§Defense lineup updated
+991§Network is shaky. Your result is saved on this device and will be submitted next time you enter the Arena.
+992§Settling points…
+993§This result failed verification and earns no points.
+994§Challenges left today: {0}
+995§Promoted to
+996§Dropped to
+997§{0} {1} rank!
+998§Points {0}{1}
+999§Arena defense lineup
+1000§Season rewards
+1001§Daily rank reward
+1002§{0}: {1}
+1003§Defense lineup updated to your current deployed lineup
+1004§Challenge other lords' defense lineups · {0} attempts a day · Season settles every Monday 00:00 (Beijing time)
+1005§The Arena isn't open yet
+1006§After Stage {0}, you can test your army against other lords.
+1007§Can't reach the Arena
+1008§Retry
+1009§Entering the Arena…
+1010§Claimed today
+1011§Fight once first
+1012§Last season: #{0} · {1}
+1013§#{0} this week
+1014§Unranked
+1015§{1} pts to {0}
+1016§Top rank reached
+1017§Differs from your current lineup
+1018§Sync with current lineup
+1019§Set as current lineup
+1020§{0} · {1} pts
+1021§{0} · Peak {1}
+1022§Rank progress
+1023§Today's challenges
+1024§Attack {0}W {1}L · Defense {2}W {3}L
+1025§Defense lineup · Power {0}
+1026§Daily rank reward · {0}
+1027§Season ends in {0}
+1028§Challenge
+1029§Battle Log{0}
+1030§Leaderboard
+1031§Looking for opponents…
+1032§No suitable opponents right now
+1033§Tough
+1034§Favorable
+1035§Even
+1036§Bot
+1037§{0} {1} pts
+1038§Power {0} · {1}
+1039§New Opponents
+1040§Your power {0} · Beating tougher foes earns more points
+1041§No battle logs yet. Go challenge a lord!
+1042§Attack
+1043§Defense
+1044§Void
+1045§No lords are ranked this week. The first could be you!
+1046§Top 100 earn weekly season rewards (#1 gets 300 gems)
+1047§Wrong save code or recovery password
+1048§Too many attempts. Please try again in 1 hour
+1049§Save data is invalid and can't be uploaded
+1050§That backup no longer exists
+1051§Cloud save identity check failed
+1052§Cloud save isn't enabled yet
+1053§This device's identity doesn't match the cloud. Clear this site's data, reopen and try again
+1054§· Tower floor {0}
+1055§Stage {0} · {1} heroes{2}
+1056§{0}/{1} {2}:{3} ({4})
+1057§Cloud save error
+1058§Save is too large; sync skipped for now
+1059§Local progress is far behind the cloud; sync paused
+1060§The cloud has a newer save; sync paused
+1061§Cancel
+1062§Already shown at creation (can be reset under "Manage")
+1063§Save code
+1064§Recovery password
+1065§Recovery password: {0}
+1066§Azure Banners save code: {0}{1}
+1067§Cloud save is on
+1068§Your progress saves to the cloud automatically. If you switch phones, clear browser data, or delete the home-screen icon, enter the save code and recovery password below to get it back.
+1069§Take a screenshot! You can reset a lost password in Settings, but a lost save code can't be recovered.
+1070§Copy
+1071§I've saved it
+1072§Local progress is far behind the cloud
+1073§Cloud save found. Restore it?
+1074§To protect your progress, a cloud save won't be overwritten by one with less progress. Restore the cloud save?
+1075§The cloud save is newer than the one on this device. Restoring replaces your local save (the original is kept as a local backup).
+1076§Cloud
+1077§Saved at
+1078§Local
+1079§Not now
+1080§Restore Cloud Save
+1081§Sync paused. Handle it in Settings
+1082§Restoring…
+1083§Restore with save code
+1084§Enter the save code and recovery password shown in Settings on your original device. Your Arena rank comes back too.
+1085§6 characters
+1086§Find Save
+1087§Please fill in both the save code and recovery password
+1088§Searching…
+1089§· Latest
+1090§Restore Selected
+1091§Found it. Pick one and tap "Restore Selected".
+1092§Confirm restore?
+1093§Your local progress ({0}) is ahead of the selected save ({1}). Restoring replaces your local save, and the original is kept as a local backup.
+1094§Restore Anyway
+1095§Restored. Re-entering the game…
+1096§Not connected to the cloud; will retry shortly
+1097§Not enabled yet (turns on after you pick a name)
+1098§Paused: local progress is behind the cloud
+1099§Paused: the cloud has a newer save
+1100§Sync failed; will retry shortly
+1101§Synced · {0} · v{1}
+1102§Waiting for first sync
+1103§Not saved (can be reset under "Manage")
+1104§Screenshot your save code and recovery password; use them to recover progress on a new device.
+1105§Cloud Save
+1106§Manage
+1107§Manage Cloud Save
+1108§Sync Now
+1109§Restore latest cloud save
+1110§Restore with another save code
+1111§Overwrite cloud with local
+1112§Reset recovery password
+1113§Syncing…
+1114§The cloud holds a save with different progress. Choose how to handle it first
+1115§Already up to date
+1116§Synced to the cloud
+1117§Sync failed; will retry shortly
+1118§Restore the latest cloud save?
+1119§Cloud: {0} ({1})
+1120§Local: {0}
+1121§Restoring replaces your local save, and the original is kept as a local backup.
+1122§Restore
+1123§Overwrite the cloud with local?
+1124§The cloud's progress is higher. 
+1125§Cloud: {0}
+1126§{0}Overwriting keeps the 3 most recent cloud backups.
+1127§Overwrite Cloud
+1128§Cloud overwritten with your local save
+1129§Failed
+1130§Reset recovery password?
+1131§The old recovery password stops working immediately. Be sure to screenshot the new one.
+1132§Reset
+1133§Cloud save restored
+1134§The cloud has a newer save
+1135§Already have a save? Enter your save code to restore

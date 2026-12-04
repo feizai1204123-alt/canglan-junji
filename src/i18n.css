@@ -1,0 +1,41 @@
+/* 语言：选择页 + 设置里的切换 + 英文版的"装得下"微调（只在 html[lang=en] 下生效，中文版完全不受影响） */
+.lang-card { width: min(440px, 92vw); }
+.lang-card h1 { letter-spacing: .06em; font-size: clamp(16px, 3vw, 22px); }
+.lang-row { display: flex; gap: 12px; margin: 12px 0 6px; }
+.lang-btn {
+  position: relative; flex: 1; min-width: 0; min-height: 66px;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;
+  padding: 8px 10px; letter-spacing: .04em;
+}
+.lang-btn b { font-size: 22px; line-height: 1.1; }
+.lang-btn small { font-size: 12px; opacity: .8; font-weight: 700; }
+.lang-btn .lang-sug { position: absolute; top: 4px; right: 8px; font-style: normal; font-size: 12px; color: #ffe08a; }
+.lang-btn.gold .lang-sug { color: #8d2a2a; }
+.lang-note { margin: 8px 0 2px; }
+.lang-set { flex-wrap: wrap; }
+.lang-seg { display: flex; gap: 0; margin-left: auto; border: 1px solid #b08a4a; border-radius: 10px; overflow: hidden; }
+.lang-seg button {
+  min-width: 78px; min-height: 36px; padding: 4px 14px; font-weight: 900; font-size: 14px;
+  background: #fffaf0; color: #5c4a36; border: 0; cursor: pointer;
+}
+.lang-seg button + button { border-left: 1px solid #b08a4a; }
+.lang-seg button.on { background: linear-gradient(180deg, #c85a4e, #8d2a2a); color: #f8ecd0; }
+@media (max-height: 400px) {
+  .lang-btn { min-height: 52px; }
+  .lang-btn b { font-size: 19px; }
+  .lang-row { margin: 8px 0 4px; }
+}
+
+/* ---- English fit ---- */
+html[lang="en"] .nav button { font-size: 12.5px; padding-left: 2px; padding-right: 2px; letter-spacing: -.01em; }
+html[lang="en"] .node small { font-size: 10px; line-height: 1.1; max-width: none; white-space: nowrap; }
+html[lang="en"] .node small { font-size: 9.5px; }
+html[lang="en"] .arena-opp-info { width: 38%; min-width: 130px; }
+html[lang="en"] .arena-opp-info b { white-space: normal; font-size: 13.5px; line-height: 1.12; overflow: visible; }
+html[lang="en"] .arena-card .btn { font-size: 12.5px; line-height: 1.12; padding-left: 8px; padding-right: 8px; }
+/* 英文版字体：拉丁字母优先用系统无衬线体，中文字（玩家名等）仍回落到原字体栈 */
+html[lang="en"] { --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "WenQuanYi Micro Hei", "Droid Sans Fallback", "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", sans-serif; }
+html[lang="en"] .nav button { font-size: 12px; letter-spacing: -.02em; }
+html[lang="en"] .skill-btn { padding: 1px 2px; }
+html[lang="en"] .skill-btn em, html[lang="en"] .skill-btn strong { font-size: 10.5px; line-height: 1.15; }
+html[lang="en"] .skill-btn .ring { margin-bottom: 2px; }

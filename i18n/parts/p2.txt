@@ -1,0 +1,410 @@
+330§Today's order reward has been claimed.
+331§You can claim again once the device date is restored.
+332§To Campaign
+333§Claimed today
+334§Claim Order Reward
+335§The device date is earlier than the last record. Restore the date, then claim.
+336§View Canglan
+337§Check in once a day; after 7 total days you receive a 5★ hero. Missed days still count toward the total.
+338§Check-in progress
+339§/ 7 days
+340§7-day check-in progress
+341§Check-in rewards
+342§Full portrait of {0}
+343§Day 7 reward
+344§If you already own Canglan, Day 7 pays {0} gems instead.
+345§Today's Order
+346§Win any campaign stage to earn an extra
+347§.
+348§You already own Canglan, so the 7-Day Gift paid out {0} gems.
+349§5★ hero {0} has joined your army.
+350§Checked in
+351§Order reward claimed
+352§{0}, received {1}.
+353§Save failed. Check your browser storage and try again.
+354§Reward status updated. Check today's progress.
+355§Continue Stage {0}
+356§View Campaign
+357§Start Battle 1
+358§Campaign Map
+359§Sound: Off
+360§Sound: On
+361§Lord
+362§Lord name
+363§A
+364§Azure Banners
+365§Land of Aetheran · Build Your Army
+366§Tavern Recruit
+367§Hero Roster
+368§Drill Camp
+369§Restart the Age
+370§An original fantasy war game · Progress is saved on this device
+371§Pick a stage, set your formation, then march. Cleared {0} / 12
+372§{0} · Lv {1}
+373§Close
+374§Enemy power {0} · Your lineup {1}
+375§{0} Reward {1}{2} {3}{4}
+376§To Formation
+377§Wayfarer's Tavern
+378§Unenlisted folk sit by the hearth. Recruited {0} / {1}
+379§Gold Recruit
+380§1★ 48% · 2★ 32% · 3★ 14% · 4★ 5% · 5★ 1%
+381§{0} more pulls to a guaranteed 5★
+382§Recruit One
+383§Gem Recruit
+384§1★ 20% · 2★ 27% · 3★ 30% · 4★ 15% · 5★ 8%
+385§Duplicates convert to gold. 3★ and above also gain a level.
+386§All
+387§Owned
+388§Not owned
+389§Owned · Lv {0}
+390§No heroes match this filter.
+391§Collected
+392§Filter heroes by ownership
+393§Hero list
+394§Back to Roster
+395§Can't find that hero.
+396§, 
+397§Counters {0}
+398§To Stage 5 Formation
+399§Skill · {0}
+400§Lv 1 base stats
+401§HP
+402§ATK
+403§DEF
+404§Power
+405§Recruit from
+406§To Tavern
+407§{0} · Squad {1} · Drill {2}
+408§No heroes on your roster yet.
+409§HP {0} → {1}
+410§ATK {0} → {1}
+411§Power {0} → {1}
+412§Add 1 Troop
+413§This squad is full.
+414§Star cap reached
+415§Next level +8%.
+416§Drill +1
+417§Drill is maxed.
+418§Max level 10
+419§{0} · Lv {1} · Power {2}
+420§Squad {0} / {1} (base {2}) · Drill {3} / {4}
+421§Expand
+422§Currently {0} troops. Each extra troop raises the squad's HP and ATK.
+423§Drill
+424§Currently Lv {0}: ATK and HP +{1}%.
+425§Pick a hero, then Expand or Drill. Higher tiers cost gems.
+426§No entry for this one in the troop ledger.
+427§Max level
+428§Counters no particular troop type; heals and sustains.
+429§Upgrade to Lv {0}
+430§Weapon
+431§Armor
+432§Trinket
+433§HP {0}{1}
+434§ATK {0}{1}
+435§DEF {0}{1}
+436§Power {0}
+437§Skill "{0}": {1}
+438§Recruit from: {0}
+439§To Drill Camp
+440§· Boss
+441§{0} · Lv {1}
+442§{0} counters {1}
+443§Put Infantry in front so the ranged units have room to deal damage.
+444§Crossbowmen counter Cavalry and Horse Archers. Put Brook in back-close; if Oran deploys, back-far.
+445§Recruit Brook for free
+446§Your lineup is full. Free a slot by hand.
+447§Use suggested slots
+448§Enemy front row
+449§Enemy back row
+450§Enemies & Tips
+451§{0} · Power {1}
+452§Empty
+453§Deployed
+454§{0} selected. Tap a slot to place them.
+455§Tap a hero, then a slot. Tap a deployed slot to remove.
+456§Save & Back
+457§Fight
+458§Formation · {0}
+459§Back
+460§{0} Star Chest ({1}★) is ready to open!
+461§Retreated, no reward
+462§Brook has joined. Adjust by hand or use the suggested slots.
+463§Slots adjusted
+464§Clear the previous stage first
+465§This wipes your local save. Heroes, gold and stage progress return to the start.
+466§Restart
+467§Keep
+468§Not enough gold
+469§Not enough gems
+470§An Old Friend Returns
+471§New Companion Joins
+472§, and gained a level
+473§Already own {0}; converted to {1} gold{2}.
+474§{0} joins the army. {1}
+475§Skill "{0}"
+476§Add to Roster
+477§Not enough resources, or already maxed
+478§Not enough gold, or already max level
+479§Not enough gold, or gear already maxed
+480§Deploy at least one hero
+481§Daily Boss unlocks after Stage {0}
+482§No attempts left today. Come back tomorrow.
+483§(not set; recorded on this device only)
+484§Chief Slain
+485§Defeated!
+486§Final Blow
+487§Conqueror of the Royal City
+488§General of Canglan
+489§Northern Captain
+490§Frontier Captain
+491§Novice Lord
+492§Canglan
+493§Northmarch
+494§Frostfield
+495§Ravenvale
+496§Icecrown
+497§Silvermoon
+498§Kingsreach
+499§Ironthorn
+500§Snowpine
+501§Bluesteel
+502§Redpennant
+503§Duskhorn
+504§Count
+505§of the Wolf
+506§of the Hawk
+507§Knight
+508§Priest
+509§Shieldguard
+510§Hunter
+511§Marshal
+512§Captain
+513§Wanderer
+514§Swordsman
+515§Traveler
+516§Warden
+517§Standard-bearer
+518§Ranger
+519§Frostwing
+520§Nightowl
+521§Blackrider
+522§Coldriver
+523§Goldspear
+524§Cloudboat
+525§Moonblade
+526§Longsong
+527§Homegeese
+528§Tidelistener
+529§Spearsleeper
+530§Snowdrinker
+531§Brokenspear
+532§Whitefeather
+533§Ironcoat
+534§Stonewarden
+535§Starbanner
+536§Morninglight
+537§Windcorridor
+538§Count Canglan
+539§Leave your lord name
+540§Your banner marches under this name. 2 to 12 characters.
+541§e.g. Count Canglan
+542§Random name
+543§2–12 characters: letters, digits, or Chinese
+544§March under this name
+545§One more character, please
+546§Letters, digits or Chinese only. No spaces or symbols.
+547§A fine name. Tap confirm below to begin your age.
+548§Please write a name of 2–12 characters first
+549§Tower Guard
+550§Stair Shieldguard
+551§Tower Footman
+552§Window Archer
+553§Cloister Archer
+554§Terrace Archer
+555§Trap Crossbowman
+556§Spire Crossbowman
+557§Ironstring Crossbowman
+558§Phantom Lancer
+559§Whirling Lancer
+560§Tower Base Rider
+561§Gallery Horse Archer
+562§Windwalk Horse Archer
+563§Phantom Horse Archer
+564§Lamp Priest
+565§Heart Priest
+566§Candle Priest
+567§Chained Barbarian
+568§Tower Cell Axeman
+569§Berserk Axeband
+570§Floor {0} Guardian
+571§Trial Tower · Floor {0}
+572§A guardian holds this floor.
+573§The tower's garrison changes every day.
+574§Ironthorn Warden
+575§Warden of Ironthorn Keep. The harder you hit, the thicker the shield wall.
+576§Frostwolf Khan
+577§The khan who tours the north with a wolf-hide drum. One stomp cracks the ice.
+578§Icecrown Warlock
+579§A warlock calling lightning under the aurora. Don't let him cast a second bolt.
+580§Black Griffin Wings
+581§Her horse archery turns people into sheep. Staying close is safer than staying far.
+582§Blackcloud Commander
+583§Leader of the Blackcloud lancers. The ground shakes when they charge.
+584§Crimson Priestess
+585§Keeps healing her allies. Only focused fire can bring her down.
+586§Regent's Shade
+587§A shadow the Black Griffin Regent left at the Royal City Breach. It returns every day.
+588§Boss's Bodyguard
+589§Boss's Attendant
+590§Daily Boss · {0}
+591§Damage Rewards
+592§No new damage tier reached this time.
+593§· Boss defeated!
+594§This run
+595§· Today's total
+596§{0} attempts left today
+597§Bronze
+598§Silver
+599§Gold
+600§Platinum
+601§Champion
+602§Arena identity check failed. Please re-enter.
+603§You haven't joined the Arena yet.
+604§Lineup data is invalid. Please set your defense lineup again.
+605§Set your defense lineup first.
+606§This opponent can't be challenged right now. Try a new batch.
+607§This challenge has expired.
+608§This challenge was already settled.
+609§Reward already claimed.
+610§Finish 1 challenge today first, then claim.
+611§No results last season.
+612§Account data error. Season rewards can't be claimed for now.
+613§Too many actions. Please try again shortly.
+614§The network is shaky. Please try again shortly.
+615§Something went wrong in the Arena
+616§Nameless Lord
+617§Arena · {0}
+618§Defense lineup of {0} ({1} · {2} pts), commanded by the computer.
+619§Settling soon
+620§{0}d {1}h
+621§{0}h {1}m
+622§Just now
+623§{0} min ago
+624§{0} h ago
+625§{0} d ago
+626§Chapter 1 · Canglan Frontier
+627§Canglan Frontier
+628§Chapter 2 · Northern Frostfields
+629§Northern Frostfields
+630§Chapter 3 · Royal City Storm
+631§Royal City Storm
+632§Ravenhead Cavalier
+633§In the canyon you hear hooves first, then crows. The Ravenhead Cavalier waits at the mouth of the valley.
+634§The Blackcloud commander's lancers hold the ridge pass. Beyond lies the northern snowfield.
+635§Black Griffin Outpost
+636§The Regent's vanguard camps at the snowfield pass, griffin eyes on the banners watching south.
+637§Outpost Footman
+638§Griffin Vanguard
+639§Outpost Crossbowman
+640§Outpost Priest
+641§Snow Horse Archer
+642§Glacier Ford
+643§The ice cracks loudly, and the crossbows on the far bank are colder than it.
+644§Ford Shieldguard
+645§Ice-armor Axeman
+646§Glacier Crossbowman
+647§Snowpine Forest
+648§Snow falls without a sound; the bowstrings in the trees stay taut.
+649§Forest Footman
+650§Snow Wolf Rider
+651§Pineshade Archer
+652§Forest Horse Archer
+653§Frostwolf Court
+654§The Frostwolf Khan sits on an ice throne, a whole wall of wolf-hide drums at his feet.
+655§Court Axe Guard
+656§Drummer Priest
+657§Court Archer
+658§Whitebone Pass
+659§Old battlefield armor lies buried under the snow and clinks when the wind blows.
+660§Bone-armor Footman
+661§Pass Lancer
+662§Pass Crossbowman
+663§Pass Archer
+664§Snowstorm Waystation
+665§Smoke still rises from the waystation chimney, packed with mercenaries inside.
+666§Waystation Barbarian
+667§Waystation Lancer
+668§Waystation Footman
+669§Waystation Horse Archer
+670§Coldiron Mine
+671§Miners are driven into the tunnels while guards set crossbows at the pit mouth.
+672§Mine Shieldguard
+673§Mine Axeman
+674§Pit-mouth Crossbowman
+675§Mine Priest
+676§Frozen Lake Watchtower
+677§The lamp in the lake watchtower never goes out, and cavalry patrol below without rest.
+678§Watchtower Footman
+679§Lake Patrol Lancer
+680§Tower Archer
+681§Tower Crossbowman
+682§Watchtower Priest
+683§Aurora Fortress
+684§The Icecrown Warlock calls lightning down from the walls, and the snow under the aurora is purple.
+685§Fortress Shieldguard
+686§Fortress Axe Guard
+687§Fortress Lancer
+688§Wall Archer
+689§Fortress Priest
+690§Scorched Village
+691§On the road south, the village has burned to charcoal.
+692§Scorched Footman
+693§Scorched Barbarian
+694§Scorched Lancer
+695§Scorched Archer
+696§Scorched Priest
+697§Twilight Highway
+698§A whole company of horse archers hides in the woods along the road.
+699§Highway Footman
+700§Highway Lancer
+701§Woodland Horse Archer
+702§Broken Bridge
+703§The bridge is half cut away, and crossbowmen on the far bank wait for you to cross.
+704§Bridgehead Shieldguard
+705§Bridgehead Axeman
+706§Far-bank Crossbowman
+707§Army Priest
+708§Beacon Tower
+709§Once the beacon is lit, the whole defensive line wakes up.
+710§Beacon Barbarian Guard
+711§Beacon Lancer
+712§Beacon Footman
+713§Beacon Archer
+714§Beacon Priest
+715§Griffin Roost Fortress
+716§The Black Griffin Wings guard the fortress; her horse archery turns men into sheep.
+717§Fortress Footman
+718§Fortress Lancer
+719§Fortress Axe Guard
+720§Fortress Crossbowman
+721§Fortress Priest
+722§Royal City Outskirts
+723§The outskirts' alleys are narrow, and archers line the rooftops.
+724§Street-fight Footman
+725§Street-fight Axeman
+726§Rooftop Archer
+727§Alley Priest
+728§Bloodbanner Camp
+729§The Bloodbanner camp is the Regent's private army. In a charge, they know only the banner.
+730§Bloodbanner Lancer
+731§Bloodbanner Axe Guard
+732§Bloodbanner Horse Archer
+733§Bloodbanner Crossbowman
+734§Bloodbanner Priest
+735§Royal Stables
+736§The city's finest warhorses are kept here, and so are the best riders.
+737§Stable Guard
+738§Royal Lancer
+739§Royal Horse Archer

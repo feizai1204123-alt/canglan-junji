@@ -1,0 +1,330 @@
+0§Infantry
+1§Archer
+2§Crossbowman
+3§Cavalry
+4§Horse Archer
+5§Cleric
+6§Barbarian
+7§Frontline tank
+8§Backline volley
+9§Armor-piercing ranged
+10§Fast striker
+11§Skirmisher
+12§Healing & sustain
+13§Melee burst
+14§Shield Bash
+15§Slams the nearest enemy, dealing damage and briefly stunning them.
+16§Arrow Rain
+17§Arrows blanket the field, hurting every enemy.
+18§Thunderbolt
+19§Lightning wrecks one squad and splashes the neighbors.
+20§Charge
+21§Smashes into the enemy line with a heavy blow and a brief daze.
+22§Polymorph
+23§Turns enemies into sheep, leaving them unable to act.
+24§Mending Light
+25§Heals all your squads.
+26§Earthsplitter
+27§Stomps the ground, damaging and stunning nearby enemies.
+28§Ash
+29§Field's Edge
+30§A shieldman from the farms. His armor has been patched more than once.
+31§Wren
+32§Shortbow
+33§Her aim has barely cleared village school; a strong wind sends arrows wide.
+34§Tiber
+35§Old Crossbow
+36§His uncle's crossbow, restrung twice.
+37§Stableboy Jo
+38§Post Horse
+39§Rides a horse the relay station retired. The rider's steadier than the horse.
+40§Aiya
+41§Herder's Bow
+42§Traveled with a caravan. Knows exactly one spell, and it's shaky.
+43§Brother Pip
+44§Sweeper
+45§Does the odd jobs at the temple. His light barely reaches his own sleeve.
+46§Pebble
+47§Woodcutter's Axe
+48§A woodcutter who still fights with the same axe.
+49§Finch
+50§Bamboo Bow
+51§A light bow and a lighter archer, made for hitting the unhelmeted.
+52§Zhou Meng
+53§Militia
+54§Militia captain. A door knocker from home is nailed to his shield.
+55§Lin Xia
+56§Woodwalker
+57§Can tell which leaf in the forest is a person.
+58§Han Nu
+59§Rapid Fire
+60§Stacks three bolts at once, aimed at horses' breastplates.
+61§Zhao Le
+62§Courier Rider
+63§Can rein in a spooked horse. Her own temper, not so much.
+64§Shana
+65§Windstring
+66§A scout from the steppe. Her spell arrives before her arrow.
+67§Ming Xin
+68§Medic's Satchel
+69§Asks about the wound first, and whether you stood in the wrong spot second.
+70§Batu
+71§Twin Blades
+72§Two short axes, and footsteps heavier than a war drum.
+73§Cheng Shou
+74§Palisade
+75§Guarded a palisade gate for three years. His shield is wider than the gate.
+76§Canglan
+77§Warlord
+78§Warlord of Canglan City. Three wind-marks on her shield.
+79§Frostchord
+80§Snowquill
+81§White-fletched arrows that fall like frost.
+82§Stormbolt
+83§Sky Arbalest
+84§The clouds sink a little when she fires. She says it's the crossbow's temper.
+85§Sunchaser
+86§Gilded Reins
+87§White horse, golden reins. Charges with the sun at his back.
+88§Dawnlight
+89§Crown of Light
+90§Wounds glow faintly wherever she walks.
+91§Mountainsplitter
+92§Mountain Lord
+93§One swing of the axe and the stones on the slope jump.
+94§Tobin
+95§Greywall Guard
+96§Three winters on the northern wall. His shield is wider than his face.
+97§Milei
+98§Woodwind
+99§Hears the hum of feathers in the wind. Her arrow beats her words.
+100§Brook
+101§Ironstring
+102§Tunes the string until it sings, then goes for legs and helm seams.
+103§Duncan
+104§Short Lance
+105§A short lance, a fast horse, and no turning back once he's in the ranks.
+106§Naya
+107§Steppe String
+108§From the eastern steppe, with a polymorph charm tucked in her quiver.
+109§Oran
+110§Morning Prayer
+111§Bandages first, then raps stubborn helmets with a staff.
+112§Grom
+113§Bonebreaker
+114§An axe has two sides, but usually one reason.
+115§Lina
+116§Sparrowquill
+117§Sparrow-brown fletching, aimed at the banner-bearer's wrist.
+118§Calan
+119§Canglan Bulwark
+120§Canglan City's last shield. While it stands, the gate stands.
+121§Iola
+122§Thundermark
+123§Thunder runes on the crossbow; the sky dims when it fires.
+124§Leiwen
+125§Windrunner
+126§White horse, red plume. Charges with the wind behind him.
+127§Sevin
+128§Holy Crown
+129§A borrowed crown of light, shared with those still standing.
+130§Vilan
+131§Foxshade
+132§No one saw her draw. They only saw the enemy turn into sheep.
+133§Hawk
+134§Stonecleaver
+135§One kick and the iron nails of a gate pop out.
+136§Unknown hero {0}
+137§Front · Close
+138§Good for Infantry, Barbarians
+139§Front · Mid
+140§Good for Cavalry charges
+141§Front · Far
+142§Back · Close
+143§Good for Clerics, Crossbowmen
+144§Back · Mid
+145§Good for Archers, Horse Archers
+146§Back · Far
+147§Good for Archers, Crossbowmen
+148§Adrian
+149§Please rotate your phone
+150§Azure Banners lays out the battlefield in landscape. Turn your phone sideways to continue. If your system allows it, the button below will try to lock landscape.
+151§Lock landscape
+152§This phone can't rotate itself. Please turn it sideways by hand.
+153§Dusk Farmstead
+154§Bandits hold the farmhouse by the wheat field. Their shields and bows are still rough.
+155§Grey Cap
+156§Shortfeather
+157§Pinewood Pass
+158§The forest road is narrow, and stray arrows slip out from behind pine boughs.
+159§Pass Spearman
+160§Forest Archer
+161§Whitebeach Outpost
+162§Mercenaries on the shingle refuse to yield. Their crossbows are already drawn.
+163§Beach Footman
+164§Outpost Crossbowman
+165§Whitebeach Archer
+166§Broken Gate Fort
+167§The Bloodbanner warden took the gate off its hinges and nailed it into a walking wall.
+168§Gate Barbarian
+169§Bloodbanner Warden
+170§Wall Archer
+171§Ravensong Valley
+172§In the canyon you hear hooves first, then crows.
+173§Valley Lancer
+174§Valley Footman
+175§Cliff Horse Archer
+176§Ravenfeather Archer
+177§Redshore Ford
+178§Two ranks of crossbows seal the crossing, and someone behind them is chanting prayers.
+179§Ford Shieldman
+180§Redshore Axeman
+181§Left Crossbow
+182§Ford Priest
+183§Right Crossbow
+184§Windswept Wastes
+185§Horse archers fill the dunes, and up close there are axes too.
+186§Wastes Lancer
+187§Sandstorm Axeband
+188§Left Flank Horse Archer
+189§Ridge Archer
+190§Right Flank Horse Archer
+191§Ironthorn Keep
+192§The Stonecleaver Barbarian King guards the gate. Iron thorns bristle on every shield.
+193§Keep Footman
+194§Stonecleaver King
+195§Gate Lancer
+196§Keep Crossbowman
+197§Keep Priest
+198§Keep Archer
+199§Holy Spring Ruins
+200§The chapel has collapsed, but the chanting carries on behind two ranks of spears.
+201§Ruins Guard
+202§Spring Lancer
+203§Broken Crossbow
+204§Left Chanter
+205§Right Chanter
+206§Blackcloud Ridge
+207§Black clouds press down on the ridge, with heavy armor and long spears ranked to the foot of the slope.
+208§Ridge Lancer
+209§Blackcloud Footman
+210§Ridge Crossbowman
+211§Ridge Horse Archer
+212§Blackcloud Axeband
+213§Frostthroat Camp
+214§The Steppe Pact and the barbarians have joined their campfires into one line.
+215§Frostthroat Axeband
+216§Camp Gate Footman
+217§Left Bowman
+218§Right Bowman
+219§Campfire Priest
+220§Royal City Breach
+221§The Black Griffin Regent closes the last gate. Beyond it lies the royal banner.
+222§Gate Footman
+223§Black Griffin Regent
+224§Breach Barbarian
+225§Wall Crossbowman
+226§Palace Priest
+227§Wall Horse Archer
+228§Unknown stage {0}
+229§Weekly Puzzle · {0}
+230§No skills were cast this battle
+231§Lord {0}
+232§Heroes {0}/{1}
+233§Troops {0}/{1}
+234§Time {0}s
+235§{0} stars
+236§Crossbow Close
+237§Crossbow Far
+238§{0}-star clear
+239§Not cleared
+240§Azure Banners · Lord {0} · Weekly Puzzle · {1}\n{2} | {3} | Heroes {4}/{5} | Troops {6}/{7} | {8}s
+241§Weekly Puzzle report (copyable)
+242§Copied
+243§Best {0} · {1}s · {2} troops survived
+244§Weekly Puzzle
+245§From {0} · Ravensong Valley
+246§Take Ravensong Valley with a fixed army
+247§This week's enemies {0}
+248§Both sides use fixed lineups. Pick Brook's slot and take Ravensong Valley within 90 seconds. Results are tracked separately.
+249§Deploy · Crossbow Close
+250§Deploy · Crossbow Far
+251§Back to Home
+252§Crit
+253§Enemy Chief
+254§Enemy
+255§The banner is still yours.
+256§When the fight is done, only your footsteps are left in the wind.
+257§The enemy line is broken. Help the wounded up.
+258§Aetheran will remember one more name.
+259§The armies fight on their own. When the enemy closes in, Milei can unleash Arrow Rain.
+260§Lit hero portraits can cast skills. The army fights by itself.
+261§{0} (hotkey {1})
+262§No heroes deployed
+263§Pause
+264§Battle begins
+265§The lines hold still. Retreating earns no reward.
+266§Resume
+267§Retreat
+268§Arrow Rain is ready! Tap the glowing Milei portrait, or press {0}.
+269§The enemy line has been broken!
+270§Time's up for the assault.
+271§Their defense held firm. Adjust your lineup and try again.
+272§Damage dealt to the boss has been added to today's total.
+273§Floor {0} cleared.
+274§The guards on this floor are too strong. Visit Drill Camp or level up your heroes and return.
+275§Ravensong Valley taken.
+276§Try a different formation, or save your skills for the key moment.
+277§Try a different slot next stage and see which lane holds best.
+278§Crossbowman Brook can join for free on the next stage's formation page.
+279§Try Brook in the back-close slot and Oran in back-far.
+280§Adjust your front and back rows and fight again.
+281§Gems +{0}
+282§New record
+283§Trial Rewards
+284§First Clear
+285§Replay Rewards
+286§Gold +{0}
+287§Next Floor
+288§Next Stage
+289§Copy Report
+290§Adjust Lineup
+291§Challenge Over
+292§Victory
+293§Defeat
+294§Two stars: all heroes survive · Three stars: at least half the troops survive too
+295§Keep Challenging
+296§Fight Again
+297§Back to Arena
+298§Back to Boss
+299§Back to Tower
+300§Back to Puzzle
+301§Back to Campaign
+302§· {0}s left
+303§· {0}s left · Damage {1}%
+304§Enemy {0}{1}
+305§{0} Gold
+306§{0} Gems
+307§{0} stars
+308§Recruit at the Tavern, or collect it with 7 days of sign-ins.
+309§Recruit at the Tavern, or invite them free on the Stage 5 formation page once it unlocks.
+310§Comes with a new save, and can also be recruited at the Tavern.
+311§Recruit at the Tavern with gold or gems.
+312§5★ · {0}
+313§Reward ready
+314§7-Day Gift
+315§Campaign
+316§Tavern
+317§Drill
+318§Roster
+319§Gifts
+320§Claimed
+321§Ready today
+322§Locked
+323§Day {0}
+324§Claim today's check-in
+325§7-day check-in complete
+326§Waiting for the date to recover
+327§Checked in today · come back tomorrow
+328§No campaign victory yet today.
+329§Orders complete. Claim your reward.

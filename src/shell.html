@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#101820" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="苍岚军纪" />
+    <meta name="format-detection" content="telephone=no" />
+    <meta name="screen-orientation" content="landscape" />
+    <meta name="x5-orientation" content="landscape" />
+    <title>苍岚军纪 · Azure Banners</title>
+    <meta name="description" content="苍岚军纪：免费横版策略游戏，手机浏览器即可游玩。招募英雄、排兵布阵，30关征程、试炼塔与竞技场。Azure Banners is a free landscape strategy game you can play in your phone browser." />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="苍岚军纪" />
+    <meta property="og:url" content="https://feizai1204123-alt.github.io/canglan-junji/" />
+    <meta property="og:title" content="苍岚军纪 · Azure Banners" />
+    <meta property="og:description" content="免费、不用下载的横版小兵对战。招募英雄、排兵布阵，30关剧情、试炼塔和竞技场，支持中英文。A free landscape strategy game in your phone browser — recruit heroes, deploy your troops, and fight." />
+    <meta property="og:image" content="https://feizai1204123-alt.github.io/canglan-junji/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="苍岚军纪 · Azure Banners" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="苍岚军纪 · Azure Banners" />
+    <meta name="twitter:description" content="免费、不用下载的横版小兵对战。招募英雄、排兵布阵，30关剧情、试炼塔和竞技场，支持中英文。A free landscape strategy game in your phone browser." />
+    <meta name="twitter:image" content="https://feizai1204123-alt.github.io/canglan-junji/og-image.png" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png" />
+    <link rel="alternate icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect fill='%23101820' width='64' height='64' rx='8'/%3E%3Cpath fill='%232f6fbe' d='M10 14h28l-6 18 10 2-22 24 4-16H10z'/%3E%3C/svg%3E" />
+    <script>
+(function () {
+  try {
+    var l = localStorage.getItem("canglan-lang");
+    if (!l) {
+      var n = String((navigator.languages && navigator.languages[0]) || navigator.language || "").toLowerCase();
+      l = n.indexOf("zh") === 0 ? "zh" : "en";
+    }
+    if (l === "en") {
+      document.documentElement.lang = "en";
+      document.title = "Azure Banners";
+      var a = document.querySelector('meta[name="apple-mobile-web-app-title"]');
+      if (a) a.setAttribute("content", "Azure Banners");
+      var k = document.querySelector('link[rel="manifest"]');
+      if (k) k.setAttribute("href", "manifest.en.webmanifest");
+    } else if (l !== "zh") {
+      document.title = "苍岚军纪 · Azure Banners";
+    }
+  } catch (e) {}
+})();
+</script>
+    <script type="module" crossorigin>/*GAME_JS*/</script>
+    <style rel="stylesheet" crossorigin>/*GAME_CSS*/</style>
+  <script>
+window.__CANGLAN_BUILD__ = "__BUILD__";
+(function () {
+  if (!("serviceWorker" in navigator) || !/^https?:$/.test(location.protocol)) return;
+  var BUILD = window.__CANGLAN_BUILD__;
+  var RELOAD_KEY = "canglan-sw-reloaded";
+  var TOAST_KEY = "canglan-sw-updated-toast";
+  var justReloaded = false;
+  try {
+    justReloaded = sessionStorage.getItem(RELOAD_KEY) === "1";
+    if (justReloaded) sessionStorage.removeItem(RELOAD_KEY);
+  } catch (e) {}
+  function showToast() {
+    try {
+      if (sessionStorage.getItem(TOAST_KEY) !== "1") return;
+      sessionStorage.removeItem(TOAST_KEY);
+    } catch (e) { return; }
+    var el = document.createElement("div");
+    el.className = "sw-toast";
+    el.setAttribute("role", "status");
+    el.textContent = document.documentElement.lang === "en" ? "Updated to the latest version" : "已更新到新版本";
+    (document.body || document.documentElement).appendChild(el);
+    setTimeout(function () { el.remove(); }, 3200);
+  }
+  if (justReloaded) {
+    if (document.body) showToast();
+    else document.addEventListener("DOMContentLoaded", showToast);
+  }
+  var reloading = false;
+  var pending = false;
+  function inBattle() {
+    try { return window.__canglanScreen === "battle"; } catch (e) { return false; }
+  }
+  function requestReload() {
+    if (reloading || justReloaded) return;
+    if (inBattle()) { pending = true; return; }
+    reloading = true;
+    try {
+      sessionStorage.setItem(RELOAD_KEY, "1");
+      sessionStorage.setItem(TOAST_KEY, "1");
+    } catch (e) {}
+    location.reload();
+  }
+  window.__canglanFlushUpdate = function () {
+    if (pending && !inBattle()) {
+      pending = false;
+      requestReload();
+    }
+  };
+  var hadController = !!navigator.serviceWorker.controller;
+  navigator.serviceWorker.addEventListener("controllerchange", function () {
+    if (hadController) requestReload();
+  });
+  function checkVersion(reg) {
+    fetch("version.json", { cache: "no-store" })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (j) {
+        if (!j || !j.version || !BUILD || j.version === BUILD) return;
+        if (reg && reg.update) reg.update().catch(function () {});
+        requestReload();
+      })
+      .catch(function () {});
+  }
+  navigator.serviceWorker
+    .register("sw.js?v=" + encodeURIComponent(BUILD), { updateViaCache: "none", scope: "./" })
+    .then(function (reg) {
+      function tick() {
+        reg.update().catch(function () {});
+        checkVersion(reg);
+      }
+      tick();
+      document.addEventListener("visibilitychange", function () {
+        if (document.visibilityState === "visible") tick();
+      });
+      setInterval(tick, 10 * 60 * 1000);
+    })
+    .catch(function () {});
+})();
+</script>
+  <script>(function(){var d=document.documentElement;function f(){d.style.setProperty('--app-h',window.innerHeight+'px')}f();addEventListener('resize',f);addEventListener('orientationchange',function(){setTimeout(f,120);setTimeout(f,500)});
+['gesturestart','gesturechange','gestureend'].forEach(function(n){document.addEventListener(n,function(e){e.preventDefault()})});
+document.addEventListener('contextmenu',function(e){if(!(e.target.closest&&e.target.closest('input,textarea')))e.preventDefault()});
+})();</script>
+  </head>
+  <body>
+    <div id="app"><div class="boot">苍岚军纪</div></div>
+  </body>
+</html>

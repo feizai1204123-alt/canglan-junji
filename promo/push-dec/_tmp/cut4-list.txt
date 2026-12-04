@@ -1,0 +1,2 @@
+file '/workspace/canglan-playtest/promo/push-dec/_tmp/cut4a.mp4'
+file '/workspace/canglan-playtest/promo/push-dec/_tmp/cut4b.mp4'
